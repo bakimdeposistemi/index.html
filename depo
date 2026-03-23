@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Yönlendiriliyor...</title>
+    <script>
+        // Aşağıdaki tırnak içine Google App Script URL'ni yapıştır
+        window.location.href = "https://script.google.com/macros/s/AKfyc.../exec";
+    </script>
+</head>
+<body>
+    Eğer yönlendirilmediyseniz <a href="LİNKİ_BURAYA_DA_YAZ">buraya tıklayın</a>.
+</body>
+</html>
